@@ -2,9 +2,7 @@
 BoxHead 2dPlatformer
 
 Hint: You should probably check what happens when you press <kbd>F</kbd> before you start the game.  
-
 Goal: Collect as much points as possible (It is infinite runner type of game) and dont let the red cube get you. 
-
 
 Key   | Event
 ----- | ------
@@ -15,3 +13,5 @@ Key   | Event
 <kbd>F</kbd> | Switch between sci fi and natural mode.
 <kbd>E</kbd> | Fullscreen/Windowed mode
 <kbd>R</kbd> | Restart game
+
+PS: Gifs in screenshot folder are buggy, game is not. :) 

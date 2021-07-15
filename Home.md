@@ -1,17 +1,17 @@
 # RG68-boxhead-2dplatformer
 BoxHead 2dPlatformer
 
-Predlog: Najbolje je proveriti sta se desava pritiskom na taster <kbd>F</kbd> pre pocetka igre.
+Hint: You should probably check what happens when you press <kbd>F</kbd> before you start the game.  
 
-Cilj: Dobiti sto vise poena (nema kraja igre) i pobeci od crvene kocke. 
+Goal: Collect as much points as possible (It is infinite runner type of game) and dont let the red cube get you. 
 
 
-Tipka | Događaj
+Key   | Event
 ----- | ------
-<kbd>W</kbd> | Skok ili kretanje na gore u zavisnosti od toga da li je redom iskljucen ili ukljucen rezim letenja 
-<kbd>D</kbd> | Kretanje na desnu stranu
-<kbd>A</kbd> | Kretanje na levu stranu
-<kbd>S</kbd> | Kretanje na dole, upravljanje skokom
-<kbd>F</kbd> | Menjanje postavke terena, odnosno da li igramo u "natural" ili "scifi" rezimu
+<kbd>W</kbd> | Jump/Rise depending on if flight mode is off/on. 
+<kbd>D</kbd> | Move right
+<kbd>A</kbd> | Move left
+<kbd>S</kbd> | Move down or speed up the fall.
+<kbd>F</kbd> | Switch between sci fi and natural mode.
 <kbd>E</kbd> | Fullscreen/Windowed mode
-<kbd>R</kbd> | Restart igre
+<kbd>R</kbd> | Restart game
